@@ -21,6 +21,9 @@ These errors are often encountered after:
 * Fresh installs of both VirtualBox and Vagrant
 * Upgrading VirtualBox
 
+On Mac this can be fixed by running the command:
+`VBoxManage dhcpserver remove --netname HostInterfaceNetworking-vboxnet0`
+
 The best way to workaround this is by removing all off the VirtualBox DHCP Servers. To find out which servers are installed run the following command:
 `VBoxManage list dhcpservers`
 
