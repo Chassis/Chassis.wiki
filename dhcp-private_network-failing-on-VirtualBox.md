@@ -55,3 +55,5 @@ Enabled:        Yes
 
 These adapters can be removed as follows:
 `VBoxManage dhcpserver remove --netname "HostInterfaceNetworking-VirtualBox Host-Only Ethernet Adapter #3"`
+
+Upstream Vagrant [issue #3083](https://github.com/mitchellh/vagrant/issues/3083) and fixed in [pull request #4882](https://github.com/mitchellh/vagrant/pull/4882)
