@@ -1,0 +1,1 @@
+If you'd like to use XDebug with Chassis then it's best to use this Chassis extension: https://github.com/Chassis/Xdebug
